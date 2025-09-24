@@ -1,0 +1,192 @@
+/* Tailwind CSS imports */
+@import "tailwindcss/theme";
+@import "tailwindcss/utilities";
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #1a1a1a;
+  --primary: #c1a631;
+  --primary-hover: #ae9525;
+  --primary-active: #9b8419;
+  --primary-light: #f7f5e9;
+  --text-on-primary: #ffffff;
+}
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #__next {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #9b8419; /* gold-800 */
+}
+
+a {
+  color: #c1a631; /* gold-600 */
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #ae9525; /* gold-700 */
+}
+
+/* Buttons */
+button, [type='button'], [type='submit'] {
+  background-color: #c1a631; /* gold-500 */
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover, [type='button']:hover, [type='submit']:hover {
+  background-color: #ae9525; /* gold-600 */
+}
+
+/* Form elements */
+input, textarea, select {
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #c1a631; /* gold-500 */
+  box-shadow: 0 0 0 2px rgba(193, 166, 49, 0.2); /* gold-200 with opacity */
+}
+
+/* Utility classes */
+.btn {
+  background-color: #c1a631; /* gold-500 */
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #ae9525; /* gold-600 */
+}
+
+.btn-outline {
+  border: 1px solid #c1a631; /* gold-500 */
+  color: #c1a631; /* gold-600 */
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline:hover {
+  background-color: #f7f5e9; /* gold-50 */
+}
+
+a {
+  color: #c1a631; /* gold-600 */
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #ae9525; /* gold-700 */
+}
+
+/* Buttons */
+button, [type='button'], [type='submit'] {
+  background-color: #c1a631; /* gold-500 */
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover, [type='button']:hover, [type='submit']:hover {
+  background-color: #ae9525; /* gold-600 */
+}
+
+/* Form elements */
+input, textarea, select {
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #c1a631; /* gold-500 */
+  box-shadow: 0 0 0 2px rgba(193, 166, 49, 0.2); /* gold-200 with opacity */
+}
+
+/* Utility classes */
+.btn-primary {
+  background-color: #c1a631; /* gold-500 */
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #ae9525; /* gold-600 */
+}
+
+.btn-outline {
+  border: 1px solid #c1a631; /* gold-500 */
+  color: #c1a631; /* gold-600 */
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline:hover {
+  background-color: #f7f5e9; /* gold-50 */
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f3f4f6; /* gray-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d9b84c; /* gold-400 */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #c1a631; /* gold-500 */
+}
